@@ -107,7 +107,7 @@ python plot_day.py day.csv ../images/day_simulation.png
 
 ## Status
 
-Design stage, Fall 2026. Next: component sizing confirmation, prototype integration, one week of side-by-side testing against fixed panels, and a matched test plot for the water comparison.
+Course project completed in Fall 2026: requirements, concept and sizing, control software, unit tests and simulation. The firmware is verified on a PC (tests and closed-loop simulation); measurements on a hardware prototype are the next step.
 
 ## License
 
