@@ -1,0 +1,10 @@
+# PlatformIO
+.pio/
+.vscode/
+# build outputs
+tests/test_core
+sim/simulate_day
+sim/day.csv
+__pycache__/
+.DS_Store
+Thumbs.db

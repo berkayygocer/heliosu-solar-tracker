@@ -1,0 +1,7 @@
+{
+  "name": "heliosu",
+  "version": "1.0.0",
+  "description": "Hardware-independent control logic of the HelioSu dual-axis solar tracker",
+  "frameworks": "*",
+  "platforms": "*"
+}
